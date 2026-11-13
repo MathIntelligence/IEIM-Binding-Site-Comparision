@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "IEIM: Intra-Pocket Element Interaction Manifolds for Binding-Site Similarity"
+message: "If you use this software, please cite the associated manuscript when available."
+authors:
+  - family-names: "Shahi"
+    given-names: "Alireza"
+version: "0.1.0"
+date-released: "2026-07-08"
