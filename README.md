@@ -250,6 +250,4 @@ Citation information will be added when the manuscript is available.
 
 ---
 
-## License
 
-Use the license that is appropriate for your source code and dependencies. If this repository reuses GPL-licensed EIM source code, keep the repository GPL-compatible unless you have permission to relicense the code.
