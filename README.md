@@ -1,4 +1,4 @@
-# IEIM: Intra-Pocket Element Interaction Manifolds for Binding-Site Similarity
+# IEIM: Intra-Pocket Element Interaction Manifolds for Binding-Site Comparision
 
 **IEIM** is a pocket-only extension of the Element Interaction Manifold (EIM) framework for ligand-independent binding-site similarity. In IEIM, the descriptor is computed only from protein atoms inside a selected binding pocket. Ligand information may be used only for benchmark-aligned pocket selection or pocket definition, not for feature computation.
 
